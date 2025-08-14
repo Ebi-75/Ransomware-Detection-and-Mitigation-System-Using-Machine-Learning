@@ -1,0 +1,7 @@
+import requests
+
+url = "http://127.0.0.1:5000/predict"
+data = {"feature1": 1.5, "feature2": 3.2, "feature3": 0.7}
+
+response = requests.post(url, json=data)
+print(response.json())  # Prints the prediction result
